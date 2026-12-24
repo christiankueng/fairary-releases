@@ -1,0 +1,31 @@
+# Fairary für Windows
+
+**Vergleiche deinen Lohn mit Schweizer Lohndaten.** Prüfe ein Stellenangebot, vergleiche Fixlohn und Gesamtlohn oder schätze ab, wie sich ein anderes Pensum und die Teuerung auswirken.
+
+## Download und Start
+
+[Zur aktuellen Windows-Ausgabe](https://github.com/christiankueng/fairary-releases/releases)
+
+1. Lade das ZIP mit dem Namen `Fairary-Windows-…zip` für Windows x64 herunter und entpacke es in einen eigenen, beschreibbaren Ordner.
+2. Sichere offene Eingaben und beende eine allfällige bisherige Ausgabe. Starte `Fairary.exe` per Doppelklick.
+3. Probiere Fairary mit den mitgelieferten Beispielen aus oder erstelle dein eigenes Profil.
+
+Fairary öffnet ein eigenes Fenster. Wenn die Microsoft-WebView2-Laufzeit fehlt, öffnet sich die Oberfläche im Standardbrowser. In diesem Fall muss das kleine Fairary-Fenster während der Arbeit offen bleiben. Schliesse es zum Beenden der Anwendung.
+
+## Deine Daten
+
+Die Lohnanalyse läuft lokal. Die eingebauten Vergleiche funktionieren offline. Deine Angaben bleiben zunächst im Arbeitsspeicher. Unter **Profil** kannst du sie verschlüsselt speichern oder exportieren. Bewahre Passwort und Sicherung sorgfältig auf.
+
+Für eine freiwillige Salarium-Abfrage werden erst nach deiner Bestätigung die angezeigten Merkmale an das Bundesamt für Statistik übermittelt. Ein Klick auf externe Quellen öffnet die jeweilige Website. Beim Download oder einer Update-Prüfung erhält GitHub Verbindungsdaten wie die IP-Adresse. Fairary sendet dabei keine Lohn- oder Profildaten an GitHub.
+
+Das eigene Fenster nutzt die installierte Microsoft Edge WebView2 Runtime. Microsoft Defender SmartScreen übermittelt Informationen zur Sicherheitsprüfung an Microsoft. WebView2 erfasst erforderliche und je nach Windows-Einstellungen optionale Diagnosedaten. Bei einem Absturz können Speicherabbilder an Microsoft gesendet werden. [Datenschutz bei WebView2](https://learn.microsoft.com/de-de/microsoft-edge/webview2/concepts/data-privacy) · [Microsoft-Datenschutzerklärung](https://aka.ms/privacy)
+
+## Updates
+
+Klicke unten auf die Versionsnummer. Dort kannst du nach Updates suchen und die Prüfung beim Start einschalten. Eine neue Ausgabe wird erst nach Bestätigung installiert. Sichere zuvor deine Eingaben. Nach einem Neustart musst du den verschlüsselten Arbeitsstand erneut entsperren.
+
+## Hinweise zur Beta
+
+Die Vergleiche dienen der Orientierung. Bitte prüfe wichtige Ergebnisse anhand der unter **Quellen** aufgeführten Datenstände. Melde Fehler mit fiktiven Beispielen. Stelle keine Löhne, Profile, Passwörter oder Screenshots mit persönlichen Angaben in öffentliche Fehlermeldungen.
+
+Herausgegeben von Christian Küng. [Lizenz für die persönliche Nutzung](LICENSE.md). Für Drittsoftware und Vergleichsdaten gelten die jeweils angegebenen Bedingungen.
