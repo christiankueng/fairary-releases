@@ -6,9 +6,12 @@
 
 [Zur aktuellen Windows-Ausgabe](https://github.com/christiankueng/fairary-releases/releases)
 
-1. Lade das ZIP mit dem Namen `Fairary-Windows-…zip` für Windows x64 herunter und entpacke es in einen eigenen, beschreibbaren Ordner.
-2. Sichere offene Eingaben und beende eine allfällige bisherige Ausgabe. Starte `Fairary.exe` per Doppelklick.
-3. Probiere Fairary mit den mitgelieferten Beispielen aus oder erstelle dein eigenes Profil.
+Für Windows x64 genügt einer der beiden Downloads unter **Assets**.
+
+- **Fairary.exe** kannst du direkt in einem eigenen, beschreibbaren Ordner speichern und per Doppelklick starten.
+- **Fairary-Windows-…zip** ist kleiner und enthält dieselbe EXE sowie die Anleitung `Start.txt`. Entpacke das ZIP in einen eigenen, beschreibbaren Ordner und öffne `Fairary.exe`.
+
+Sichere vor einem Wechsel deine Eingaben und beende die bisherige Version. Die EXE hat keine Windows-Codesignatur. Windows kann beim ersten Start vor einem unbekannten Herausgeber warnen.
 
 Fairary öffnet ein eigenes Fenster. Wenn die Microsoft-WebView2-Laufzeit fehlt, öffnet sich die Oberfläche im Standardbrowser. In diesem Fall muss das kleine Fairary-Fenster während der Arbeit offen bleiben. Schliesse es zum Beenden der Anwendung.
 
