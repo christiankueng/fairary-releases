@@ -13,11 +13,11 @@ Für Windows x64 genügt einer der beiden Downloads unter **Assets**.
 
 Sichere vor einem Wechsel deine Eingaben und beende die bisherige Version. Die EXE hat keine Windows-Codesignatur. Windows kann beim ersten Start vor einem unbekannten Herausgeber warnen.
 
-Fairary öffnet ein eigenes Fenster. Wenn die Microsoft-WebView2-Laufzeit fehlt, öffnet sich die Oberfläche im Standardbrowser. In diesem Fall muss das kleine Fairary-Fenster während der Arbeit offen bleiben. Schliesse es zum Beenden der Anwendung.
+Fairary öffnet ein eigenes Fenster. Unter Windows 11 folgen die Titelleiste und der Rahmen deiner Farbwahl in Fairary. Wenn die Microsoft-WebView2-Laufzeit fehlt, öffnet sich die Oberfläche im Standardbrowser. In diesem Fall muss das kleine Fairary-Fenster während der Arbeit offen bleiben. Schliesse es zum Beenden der Anwendung.
 
 ## Deine Daten
 
-Die Lohnanalyse läuft lokal. Die eingebauten Vergleiche funktionieren offline. Deine Angaben bleiben zunächst im Arbeitsspeicher. Unter **Profil** kannst du sie verschlüsselt speichern oder exportieren. Bewahre Passwort und Sicherung sorgfältig auf.
+Die Lohnanalyse läuft lokal. Die eingebauten Vergleiche funktionieren offline. Deine Angaben bleiben zunächst im Arbeitsspeicher. Unter **Profil** kannst du sie lokal speichern oder eine Sicherung exportieren. Fairary verwendet dafür ausschliesslich verschlüsselte `.fairary`-Dateien mit Passwort. Alte JSON-Profile lassen sich nicht mehr öffnen. Bewahre Passwort und Sicherung sorgfältig auf.
 
 Für eine freiwillige Salarium-Abfrage werden erst nach deiner Bestätigung die angezeigten Merkmale an das Bundesamt für Statistik übermittelt. Ein Klick auf externe Quellen öffnet die jeweilige Website. Beim Download oder einer Update-Prüfung erhält GitHub Verbindungsdaten wie die IP-Adresse. Fairary sendet dabei keine Lohn- oder Profildaten an GitHub.
 
