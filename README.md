@@ -19,6 +19,8 @@ Fairary öffnet ein eigenes Fenster. Unter Windows 11 folgen die Titelleiste und
 
 Die Lohnanalyse läuft lokal. Die eingebauten Vergleiche funktionieren offline. Deine Angaben bleiben zunächst im Arbeitsspeicher. Unter **Profil** kannst du sie lokal speichern oder eine Sicherung exportieren. Fairary verwendet dafür ausschliesslich verschlüsselte `.fairary`-Dateien mit Passwort. Alte JSON-Profile lassen sich nicht mehr öffnen. Bewahre Passwort und Sicherung sorgfältig auf.
 
+Die Datei enthält auch deine übernommenen Vergleichswerte von Salarium, Robert Half, SGB und SECO. Beim Entsperren oder Importieren kannst du sie offline ansehen. Fairary speichert keine Zustimmung zu einer Salarium-Abfrage und ruft die Werte beim Öffnen nicht erneut ab.
+
 Für eine freiwillige Salarium-Abfrage werden erst nach deiner Bestätigung die angezeigten Merkmale an das Bundesamt für Statistik übermittelt. Ein Klick auf externe Quellen öffnet die jeweilige Website. Beim Download oder einer Update-Prüfung erhält GitHub Verbindungsdaten wie die IP-Adresse. Fairary sendet dabei keine Lohn- oder Profildaten an GitHub.
 
 Das eigene Fenster nutzt die installierte Microsoft Edge WebView2 Runtime. Microsoft Defender SmartScreen übermittelt Informationen zur Sicherheitsprüfung an Microsoft. WebView2 erfasst erforderliche und je nach Windows-Einstellungen optionale Diagnosedaten. Bei einem Absturz können Speicherabbilder an Microsoft gesendet werden. [Datenschutz bei WebView2](https://learn.microsoft.com/de-de/microsoft-edge/webview2/concepts/data-privacy) · [Microsoft-Datenschutzerklärung](https://aka.ms/privacy)
