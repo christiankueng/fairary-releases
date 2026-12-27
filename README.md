@@ -4,12 +4,12 @@
 
 ## Download und Start
 
-[Zur aktuellen Windows-Ausgabe](https://github.com/christiankueng/fairary-releases/releases)
+**[Fairary 0.11.23 · Beta für Windows x64](https://github.com/christiankueng/fairary-releases/releases/tag/v0.11.23)**
 
-Für Windows x64 genügt einer der beiden Downloads unter **Assets**.
+[Fairary.exe herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.11.23/Fairary.exe) · [ZIP mit Start.txt herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.11.23/Fairary-Windows-0.11.23.zip)
 
 - **Fairary.exe** kannst du direkt in einem eigenen, beschreibbaren Ordner speichern und per Doppelklick starten.
-- **Fairary-Windows-…zip** ist kleiner und enthält dieselbe EXE sowie die Anleitung `Start.txt`. Entpacke das ZIP in einen eigenen, beschreibbaren Ordner und öffne `Fairary.exe`.
+- **Das ZIP** ist kleiner und enthält dieselbe EXE sowie die Anleitung `Start.txt`. Entpacke das ZIP in einen eigenen, beschreibbaren Ordner und öffne `Fairary.exe`.
 
 Sichere vor einem Wechsel deine Eingaben und beende die bisherige Version. Die EXE hat keine Windows-Codesignatur. Windows kann beim ersten Start vor einem unbekannten Herausgeber warnen.
 
@@ -33,4 +33,4 @@ Klicke unten auf die Versionsnummer. Dort kannst du nach Updates suchen und die 
 
 Die Vergleiche dienen der Orientierung. Bitte prüfe wichtige Ergebnisse anhand der unter **Quellen** aufgeführten Datenstände. Melde Fehler mit fiktiven Beispielen. Stelle keine Löhne, Profile, Passwörter oder Screenshots mit persönlichen Angaben in öffentliche Fehlermeldungen.
 
-Herausgegeben von Christian Küng. [Lizenz für die persönliche Nutzung](LICENSE.md). Für Drittsoftware und Vergleichsdaten gelten die jeweils angegebenen Bedingungen.
+Herausgegeben von Christian Küng. [Lizenz für die persönliche Nutzung](https://github.com/christiankueng/fairary-releases/blob/main/LICENSE.md). Für Drittsoftware und Vergleichsdaten gelten die jeweils angegebenen Bedingungen.
