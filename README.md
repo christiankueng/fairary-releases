@@ -4,9 +4,9 @@
 
 ## Download und Start
 
-**[Fairary 0.11.36 · Beta für Windows x64](https://github.com/christiankueng/fairary-releases/releases/tag/v0.11.36)**
+**[Fairary 0.11.37 · Beta für Windows x64](https://github.com/christiankueng/fairary-releases/releases/tag/v0.11.37)**
 
-[Fairary.exe herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.11.36/Fairary.exe) · [ZIP mit Start.txt herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.11.36/Fairary-Windows-0.11.36.zip)
+[Fairary.exe herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.11.37/Fairary.exe) · [ZIP mit Start.txt herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.11.37/Fairary-Windows-0.11.37.zip)
 
 - **Fairary.exe** kannst du direkt in einem eigenen, beschreibbaren Ordner speichern und per Doppelklick starten.
 - **Das ZIP** ist kleiner und enthält dieselbe EXE sowie die Anleitung `Start.txt`. Entpacke das ZIP in einen eigenen, beschreibbaren Ordner und öffne `Fairary.exe`.
