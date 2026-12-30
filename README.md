@@ -4,9 +4,9 @@
 
 ## Download und Start
 
-**[Fairary 0.11.38 · Beta für Windows x64](https://github.com/christiankueng/fairary-releases/releases/tag/v0.11.38)**
+**[Fairary 0.11.39 · Beta für Windows x64](https://github.com/christiankueng/fairary-releases/releases/tag/v0.11.39)**
 
-[Fairary.exe herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.11.38/Fairary.exe) · [ZIP mit Start.txt herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.11.38/Fairary-Windows-0.11.38.zip)
+[Fairary.exe herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.11.39/Fairary.exe) · [ZIP mit Start.txt herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.11.39/Fairary-Windows-0.11.39.zip)
 
 - **Fairary.exe** kannst du direkt in einem eigenen, beschreibbaren Ordner speichern und per Doppelklick starten.
 - **Das ZIP** ist kleiner und enthält dieselbe EXE sowie die Anleitung `Start.txt`. Entpacke das ZIP in einen eigenen, beschreibbaren Ordner und öffne `Fairary.exe`.
@@ -28,6 +28,8 @@ Das eigene Fenster nutzt die installierte Microsoft Edge WebView2 Runtime. Micro
 ## Drucken und PDF
 
 Klicke auf das Druckersymbol oder drücke Strg+P. In der Vorschau kannst du Grafiken, Tabellen und Texte aus mehreren Unterseiten auswählen und ihre Reihenfolge ändern. Quellen ergänzt du einzeln per Häkchen. Prüfe vor der Ausgabe, welche Angaben auf den A4-Seiten stehen.
+
+Lege unter «Dokumentstandard» Hoch- oder Querformat fest. Für einzelne Seiten kannst du die Ausrichtung direkt in der Vorschau oder in der «Seitenübersicht» ändern. Mit «Wie Dokument» folgt die Seite wieder dem Standard.
 
 Mit «Als PDF speichern» wählst du im Windows-Fenster den Speicherort. Im Browser wählst du im Druckdialog ein PDF-Ziel. Die PDF-Datei kann persönliche Angaben und Lohnbeträge enthalten und ist unverschlüsselt.
 
