@@ -6,9 +6,9 @@ Die Lupe bei der Berufswahl findet Tätigkeiten aus 38 Berufsgruppen. Für 76 Br
 
 ## Download und Start
 
-**[Fairary 0.12.0 · Beta für Windows x64](https://github.com/christiankueng/fairary-releases/releases/tag/v0.12.0)**
+**[Fairary 0.12.1 · Beta für Windows x64](https://github.com/christiankueng/fairary-releases/releases/tag/v0.12.1)**
 
-[Fairary.exe herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.12.0/Fairary.exe) · [ZIP mit Start.txt herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.12.0/Fairary-Windows-0.12.0.zip)
+[Fairary.exe herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.12.1/Fairary.exe) · [ZIP mit Start.txt herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.12.1/Fairary-Windows-0.12.1.zip)
 
 - **Fairary.exe** kannst du direkt in einem eigenen, beschreibbaren Ordner speichern und per Doppelklick starten.
 - **Das ZIP** ist kleiner und enthält dieselbe EXE sowie die Anleitung `Start.txt`. Entpacke das ZIP in einen eigenen, beschreibbaren Ordner und öffne `Fairary.exe`.
@@ -19,7 +19,7 @@ Fairary öffnet ein eigenes Fenster. Unter Windows 11 folgen die Titelleiste und
 
 ## Deine Daten
 
-Die Lohnanalyse läuft lokal. Die eingebauten Vergleiche funktionieren offline. Deine Angaben bleiben zunächst im Arbeitsspeicher. Unter **Profil** kannst du sie lokal speichern oder eine Sicherung exportieren. Fairary verwendet dafür ausschliesslich verschlüsselte `.fairary`-Dateien mit Passwort. Alte JSON-Profile lassen sich nicht mehr öffnen. Bewahre Passwort und Sicherung sorgfältig auf.
+Die Lohnanalyse läuft lokal. Die eingebauten Vergleiche funktionieren offline. Deine Angaben bleiben zunächst im Arbeitsspeicher. Über das Symbol rechts neben **Profil** kannst du die lokale Speicherung aktivieren oder eine Sicherung exportieren. Der Schild mit Haken bestätigt die automatische Speicherung auf deinem Gerät. Fairary verwendet dafür ausschliesslich verschlüsselte `.fairary`-Dateien mit Passwort. Alte JSON-Profile lassen sich nicht mehr öffnen. Bewahre Passwort und Sicherung sorgfältig auf.
 
 Die Datei enthält auch deine übernommenen Vergleichswerte von Salarium, Robert Half, SGB und SECO. Beim Entsperren oder Importieren kannst du sie offline ansehen. Fairary speichert keine Zustimmung zu einer Salarium-Abfrage und ruft die Werte beim Öffnen nicht erneut ab.
 
