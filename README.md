@@ -6,9 +6,9 @@ Die Lupe bei der Berufswahl findet 40’881 deutsche Berufsbezeichnungen aus 38 
 
 ## Download und Start
 
-**[Fairary 0.12.2 · Beta für Windows x64](https://github.com/christiankueng/fairary-releases/releases/tag/v0.12.2)**
+**[Fairary 0.12.3 · Beta für Windows x64](https://github.com/christiankueng/fairary-releases/releases/tag/v0.12.3)**
 
-[Fairary.exe herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.12.2/Fairary.exe) · [ZIP mit Start.txt herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.12.2/Fairary-Windows-0.12.2.zip)
+[Fairary.exe herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.12.3/Fairary.exe) · [ZIP mit Start.txt herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.12.3/Fairary-Windows-0.12.3.zip)
 
 - **Fairary.exe** kannst du direkt in einem eigenen, beschreibbaren Ordner speichern und per Doppelklick starten.
 - **Das ZIP** ist kleiner und enthält dieselbe EXE sowie die Anleitung `Start.txt`. Entpacke das ZIP in einen eigenen, beschreibbaren Ordner und öffne `Fairary.exe`.
@@ -22,6 +22,8 @@ Fairary öffnet ein eigenes Fenster. Unter Windows 11 folgen die Titelleiste und
 Die Lohnanalyse läuft lokal. Die eingebauten Vergleiche funktionieren offline. Deine Angaben bleiben zunächst im Arbeitsspeicher. Über das Symbol rechts neben **Profil** kannst du die lokale Speicherung aktivieren oder eine Sicherung exportieren. Der Schild mit Haken bestätigt die automatische Speicherung auf deinem Gerät. Fairary verwendet dafür ausschliesslich verschlüsselte `.fairary`-Dateien mit Passwort. Alte JSON-Profile lassen sich nicht mehr öffnen. Bewahre Passwort und Sicherung sorgfältig auf.
 
 Die Datei enthält auch die ausgewählten Berufsbezeichnungen und deine übernommenen Vergleichswerte von Salarium, Robert Half, SGB und SECO. Für Sicherungen mit Berufsbezeichnungen aus dem neuen Verzeichnis benötigst du mindestens Version 0.12.2. Beim Entsperren oder Importieren kannst du die Werte offline ansehen. Fairary speichert keine Zustimmung zu einer Salarium-Abfrage und ruft die Werte beim Öffnen nicht erneut ab.
+
+Ab Version 0.12.3 speichert Fairary auch die Szenarioauswahl und die Rechnung zum übernommenen Zieljahreslohn. Frühere Dateien bleiben lesbar. Sie enthalten keine Angaben zur damaligen Zielauswahl. Für Sicherungen mit diesen neuen Angaben, einer eigenen Lohnart bei Robert Half oder einem genauen Umrechnungsverhältnis des Bonus benötigst du mindestens Version 0.12.3.
 
 Für eine freiwillige Salarium-Abfrage werden erst nach deiner Bestätigung die angezeigten Merkmale an das Bundesamt für Statistik übermittelt. Ein Klick auf externe Quellen öffnet die jeweilige Website. Beim Download oder einer Update-Prüfung erhält GitHub Verbindungsdaten wie die IP-Adresse. Fairary sendet dabei keine Lohn- oder Profildaten an GitHub.
 
