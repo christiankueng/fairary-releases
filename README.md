@@ -2,11 +2,13 @@
 
 **Vergleiche deinen Lohn mit Schweizer Lohndaten.** Prüfe ein Stellenangebot, vergleiche Fixlohn und Gesamtlohn oder schätze ab, wie sich ein anderes Pensum und die Teuerung auswirken.
 
+Die Lupe bei der Berufswahl findet Tätigkeiten aus 38 Berufsgruppen. Für 76 Branchen kannst du einen eigenen Vergleich einblenden. Stundenlohn, Schichtzulagen und Provisionen lassen sich bei Vertrag und Angebot getrennt eingeben. Für Vergleiche mit einem GAV oder einer Lohnklasse kannst du eigene Werte im Lohnband hinterlegen.
+
 ## Download und Start
 
-**[Fairary 0.11.42 · Beta für Windows x64](https://github.com/christiankueng/fairary-releases/releases/tag/v0.11.42)**
+**[Fairary 0.12.0 · Beta für Windows x64](https://github.com/christiankueng/fairary-releases/releases/tag/v0.12.0)**
 
-[Fairary.exe herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.11.42/Fairary.exe) · [ZIP mit Start.txt herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.11.42/Fairary-Windows-0.11.42.zip)
+[Fairary.exe herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.12.0/Fairary.exe) · [ZIP mit Start.txt herunterladen](https://github.com/christiankueng/fairary-releases/releases/download/v0.12.0/Fairary-Windows-0.12.0.zip)
 
 - **Fairary.exe** kannst du direkt in einem eigenen, beschreibbaren Ordner speichern und per Doppelklick starten.
 - **Das ZIP** ist kleiner und enthält dieselbe EXE sowie die Anleitung `Start.txt`. Entpacke das ZIP in einen eigenen, beschreibbaren Ordner und öffne `Fairary.exe`.
